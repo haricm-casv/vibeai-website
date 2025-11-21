@@ -1,14 +1,19 @@
 # Backup files
 *.bak
-*_backup.html
-
-# OS files
-.DS_Store
+*_backup.h# System Files
 Thumbs.db
+Desktop.ini
+.DS_Store
 
-# Editor files
+# Logs
+*.log
+
+# Editor Directories
 .vscode/
 .idea/
+
+# Environment / Secrets
+env.js
 *.swp
 *.swo
 *~
